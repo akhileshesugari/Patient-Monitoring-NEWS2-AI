@@ -1,0 +1,117 @@
+patient_id,event_type,method,lead_time_min
+P001,Respiratory Failure,NEWS2,16.0
+P001,Respiratory Failure,Iso Forest,1.0
+P001,Respiratory Failure,Random Forest,0.0
+P001,Hypertensive Crisis,NEWS2,286.0
+P001,Hypertensive Crisis,Iso Forest,0.0
+P001,Hypertensive Crisis,Random Forest,0.0
+P001,Sepsis,NEWS2,34.0
+P001,Sepsis,Iso Forest,2.0
+P001,Sepsis,Random Forest,2.0
+P002,Hypertensive Crisis,NEWS2,52.0
+P002,Hypertensive Crisis,Iso Forest,1.0
+P002,Hypertensive Crisis,Random Forest,1.0
+P002,Sepsis,NEWS2,27.0
+P002,Sepsis,Iso Forest,10.0
+P002,Sepsis,Random Forest,4.0
+P003,Cardiac Event,NEWS2,13.0
+P003,Cardiac Event,Iso Forest,0.0
+P003,Cardiac Event,Random Forest,0.0
+P004,Sepsis,NEWS2,32.0
+P004,Sepsis,Iso Forest,6.0
+P004,Sepsis,Random Forest,4.0
+P004,Hypertensive Crisis,Iso Forest,0.0
+P004,Hypertensive Crisis,Random Forest,1.0
+P005,Hypertensive Crisis,NEWS2,399.0
+P005,Hypertensive Crisis,Iso Forest,1.0
+P005,Hypertensive Crisis,Random Forest,1.0
+P005,Cardiac Event,NEWS2,13.0
+P005,Cardiac Event,Iso Forest,0.0
+P005,Cardiac Event,Random Forest,0.0
+P006,Sepsis,NEWS2,30.0
+P006,Sepsis,Iso Forest,6.0
+P006,Sepsis,Random Forest,6.0
+P007,Hypertensive Crisis,NEWS2,734.0
+P007,Hypertensive Crisis,Iso Forest,0.0
+P007,Hypertensive Crisis,Random Forest,0.0
+P007,Cardiac Event,NEWS2,15.0
+P007,Cardiac Event,Iso Forest,0.0
+P007,Cardiac Event,Random Forest,0.0
+P007,Hypertensive Crisis,Iso Forest,0.0
+P007,Hypertensive Crisis,Random Forest,2.0
+P008,Cardiac Event,NEWS2,15.0
+P008,Cardiac Event,Iso Forest,0.0
+P008,Cardiac Event,Random Forest,0.0
+P009,Cardiac Event,NEWS2,15.0
+P009,Cardiac Event,Iso Forest,0.0
+P009,Cardiac Event,Random Forest,0.0
+P010,Respiratory Failure,NEWS2,18.0
+P010,Respiratory Failure,Iso Forest,0.0
+P010,Respiratory Failure,Random Forest,0.0
+P010,Hypertensive Crisis,NEWS2,44.0
+P010,Hypertensive Crisis,Iso Forest,0.0
+P010,Hypertensive Crisis,Random Forest,1.0
+P010,Respiratory Failure,NEWS2,17.0
+P010,Respiratory Failure,Iso Forest,0.0
+P010,Respiratory Failure,Random Forest,0.0
+P011,Hypertensive Crisis,Iso Forest,0.0
+P011,Hypertensive Crisis,Random Forest,1.0
+P012,Respiratory Failure,NEWS2,14.0
+P012,Respiratory Failure,Iso Forest,0.0
+P012,Respiratory Failure,Random Forest,1.0
+P013,Hypertensive Crisis,NEWS2,96.0
+P013,Hypertensive Crisis,Iso Forest,0.0
+P013,Hypertensive Crisis,Random Forest,0.0
+P013,Hypertensive Crisis,NEWS2,18.0
+P013,Hypertensive Crisis,Iso Forest,0.0
+P013,Hypertensive Crisis,Random Forest,0.0
+P014,Sepsis,NEWS2,32.0
+P014,Sepsis,Iso Forest,5.0
+P014,Sepsis,Random Forest,4.0
+P014,Cardiac Event,NEWS2,15.0
+P014,Cardiac Event,Iso Forest,0.0
+P014,Cardiac Event,Random Forest,0.0
+P014,Respiratory Failure,NEWS2,16.0
+P014,Respiratory Failure,Iso Forest,0.0
+P014,Respiratory Failure,Random Forest,0.0
+P015,Cardiac Event,NEWS2,11.0
+P015,Cardiac Event,Iso Forest,0.0
+P015,Cardiac Event,Random Forest,0.0
+P015,Cardiac Event,NEWS2,1.0
+P015,Cardiac Event,Iso Forest,0.0
+P015,Cardiac Event,Random Forest,0.0
+P015,Respiratory Failure,NEWS2,15.0
+P015,Respiratory Failure,Iso Forest,0.0
+P015,Respiratory Failure,Random Forest,0.0
+P016,Sepsis,NEWS2,30.0
+P016,Sepsis,Iso Forest,6.0
+P016,Sepsis,Random Forest,9.0
+P016,Sepsis,NEWS2,33.0
+P016,Sepsis,Iso Forest,7.0
+P016,Sepsis,Random Forest,7.0
+P016,Hypertensive Crisis,Iso Forest,0.0
+P016,Hypertensive Crisis,Random Forest,0.0
+P017,Respiratory Failure,NEWS2,17.0
+P017,Respiratory Failure,Iso Forest,1.0
+P017,Respiratory Failure,Random Forest,0.0
+P017,Sepsis,NEWS2,26.0
+P017,Sepsis,Iso Forest,10.0
+P017,Sepsis,Random Forest,5.0
+P017,Cardiac Event,NEWS2,15.0
+P017,Cardiac Event,Iso Forest,0.0
+P017,Cardiac Event,Random Forest,0.0
+P018,Respiratory Failure,NEWS2,16.0
+P018,Respiratory Failure,Iso Forest,0.0
+P018,Respiratory Failure,Random Forest,0.0
+P019,Sepsis,NEWS2,30.0
+P019,Sepsis,Iso Forest,6.0
+P019,Sepsis,Random Forest,5.0
+P019,Respiratory Failure,NEWS2,14.0
+P019,Respiratory Failure,Iso Forest,1.0
+P019,Respiratory Failure,Random Forest,0.0
+P020,Hypertensive Crisis,NEWS2,2277.0
+P020,Hypertensive Crisis,Iso Forest,0.0
+P020,Hypertensive Crisis,Random Forest,0.0
+P020,Respiratory Failure,NEWS2,15.0
+P020,Respiratory Failure,Iso Forest,0.0
+P020,Respiratory Failure,Random Forest,0.0

@@ -1,0 +1,4 @@
+Method,AUC,Precision,Recall,F1
+NEWS2,0.8451,1.0,0.5951,0.7461
+Isolation Forest,0.9918,0.4776,0.9803,0.6423
+Random Forest,0.9998,0.9997,0.9834,0.9915
